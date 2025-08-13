@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir PPDB SMP Gemilang</title>
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header id="judul" class="webstatis">
+        <img src="images/logo.png" alt="Logo" id="logo">
+        <h2>FORMULIR PENDAFTARAN CALON SISWA BARU SMP</h2>
+        <h1>Rumah Gemilang Indonesia</h2>
+    </header>
+
+    <nav id="menu" class="webstatis">
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="#">Tutorial</a>
+                <ul>
+                    <li><a href="#">Server</a></li>
+                    <li><a href="#">Web Instant</a></li>
+                    <li><a href="#">Web Development</a>
+                        <ul>
+                            <li><a href="#">Web Programming</a></li>
+                            <li><a href="#">Web Design</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Pengenalan Internet</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Video</a></li>
+            <li><a href="#">Download</a></li>
+            <li><a href="ppdb.html">PPDB</a></li>
+            <li><a href="#">Hubungi</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <p>
+            <h2>Formulir PPDB RGI</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend><strong>BIODATA SISWA</strong></legend>
+                    <div>
+                        <label for="">No. UN</label>
+                        <input type="text" name="noun" autofocus>
+                    </div>
+                    <div>
+                        <label for="">Nama Lengkap</label>
+                        <input type="text" name="nama" required>
+                    </div>
+                    <div>
+                        <label for="">Jenis Kelamin</label>
+                        <input type="radio" name="jk" value="Laki-laki">Laki-laki
+                        <input type="radio" name="jk" value="Perempuan">Perempuan
+                    </div>
+                    <div>
+                        <label for="">Tempat Lahir</label>
+                        <input type="text" name="tempat_lahir">
+                    </div>
+                    <div>
+                        <label for="">Tanggal Lahir</label>
+                        <input type="date" name="tanggal_lahir">
+                    </div>
+                    <div>
+                        <label for="">Nama Orangtua/Wali</label>
+                        <input type="text" name="ortu">
+                    </div>
+                    <div>
+                        <label for="">Alamat</label>
+                        <textarea name="alamat"></textarea>
+                    </div>
+                    <div>
+                        <label for="">Kota/Kabupaten</label>
+                        <input type="text" name="kota">
+                    </div>
+                    <div>
+                        <label for="">No. Telp/HP</label>
+                        <input type="text" name="hp">
+                    </div>
+                    <div>
+                        <label for="">Asal Sekolah</label>
+                        <input type="text" name="asal_sekolah">
+                    </div>
+                    <div>
+                        <label for="">Agama</label>
+                        <select name="agama">
+                            <option value="Islam">Islam</option>
+                            <option value="Kristen">Kisten</option>
+                            <option value="Protestan">Protestan</option>
+                            <option value="Hindu">Hindu</option>
+                            <option value="Budha">Budha</option>
+                            <option value="Konghucu">Konghucu</option>
+                        </select>
+                    </div>
+                    <div class="tombol">
+                        <label for="">&nbsp;</label>
+                        <input type="reset">
+                        <input type="submit" value="Simpan" name="simpan">
+                    </div>
+                </fieldset>
+            </form>
+        </p>
+    </section>
+    
+</body>
+
+</html>
